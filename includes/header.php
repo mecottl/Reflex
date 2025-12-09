@@ -10,7 +10,7 @@
 </head> 
 <body>
     <div class="navegacion">
-        <a href="index.php" class="logo">REFLEX</a> 
+        <a href="index.php" class="logo"><img src="src/logo.png" alt="">REFLEX</a> 
         <div class="menu"> 
             <a href="coleccion.php">Colección</a> 
             <a href="blog.php">Blog</a> 

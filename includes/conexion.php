@@ -9,10 +9,4 @@ $password = "";
 $basedatos = "reflex";
 
 $conexion = mysqli_connect($host, $usuario, $password, $basedatos);
-
-if (!$conexion) {
-    die("Error de conexión: " . mysqli_connect_error());
-}
-
-mysqli_set_charset($conexion, "utf8");
 ?>

@@ -38,7 +38,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         </div>
         
         <?php if ($error): ?>
-            <div class="mensaje-error" style="font-size: 0.85rem; padding: 10px;">
+            <div class="mensaje-error" style="font-size: 14px; padding: 10px;">
                 <?php echo $error; ?>
             </div>
         <?php endif; ?>

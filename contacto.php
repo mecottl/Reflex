@@ -14,6 +14,12 @@
                     <input type="text" id="nombre" class="formulario-input" placeholder="Tu nombre">
                 </div>
 
+            <form id="form-contacto">
+                <div class="form-group">
+                    <label>Correo</label>
+                    <input type="email" id="email" class="formulario-input" placeholder="email">
+                </div>
+
                 <div class="form-group">
                     <label>Asunto</label>
                     <input type="text" id="asunto" class="formulario-input" placeholder="Cotización / Duda">
@@ -94,9 +100,14 @@
             e.preventDefault();
 
             var nombre = $('#nombre').val().trim();
+            var email = $('#email').val().trim();
             var asunto = $('#asunto').val().trim();
             var mensaje = $('#mensaje').val().trim();
 
+            if (email === '') {
+                alert('Por favor, escribe tu email.');
+                return false;
+            }
             if (nombre === '') {
                 alert('Por favor, escribe tu nombre.');
                 return false;
@@ -111,7 +122,7 @@
                 alert('Por favor, dejanos tu mensaje.');
                 return false;
             }
-            alert('Mensaje enviado correctamenteNos pondremos en contacto pronto.');
+            alert('Mensaje enviado correctamente. Nos pondremos en contacto pronto.');
 
             $('#form-contacto')[0].reset();
         });

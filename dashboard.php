@@ -1,7 +1,6 @@
 <?php
 include 'includes/conexion.php';
 
-//  sesión
 if (!isset($_SESSION['usuario_id'])) {
     header('Location: login.php');
     exit();
